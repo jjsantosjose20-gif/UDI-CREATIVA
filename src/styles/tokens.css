@@ -1,0 +1,61 @@
+/* ==========================================================================
+   UDI Creativa — Design Tokens (WCAG AA High Contrast & UDI Brand Identity)
+   ========================================================================== */
+
+:root {
+  /* Paleta Institucional Obligatoria */
+  --udi-red: #D8281B;           /* CTA principales, estados activos, alertas (5.29:1 vs #FFFFFF) */
+  --udi-red-hover: #B81F14;     /* Hover/active de botones rojos (6.67:1 vs #FFFFFF) */
+  --udi-red-ink: #A81B11;       /* Rojo accesible para texto pequeño sobre blanco/gris (7.4:1) */
+  --udi-red-soft: #FDECEB;      /* Superficie sutil roja para avisos con texto #A81B11 / #181C20 */
+
+  --udi-slate: #758695;         /* Plomo institucional: bordes, divisores, elementos gráficos */
+  --udi-slate-text: #2B343D;    /* Carbón secundario WCAG AAA/AA (12.1:1 vs #FFFFFF) para metadatos */
+  --udi-border: #D4DCE3;        /* Bordes definidos en tarjetas y controles */
+  --udi-border-strong: #758695; /* Bordes de énfasis / focus secundario */
+
+  --udi-charcoal: #181C20;      /* Carbón profundo: textos principales y títulos (17.1:1 vs #FFFFFF) */
+  --udi-charcoal-soft: #22282E; /* Subtítulos de máxima legibilidad (14.8:1 vs #FFFFFF) */
+
+  --udi-white: #FFFFFF;         /* Superficie primaria de tarjetas */
+  --udi-bg: #F5F7F9;            /* Lienzo modular de fondo claro */
+  --udi-bg-elevated: #EDF1F5;   /* Superficie secundaria para chips/burbujas entrantes */
+
+  /* Estados Semánticos (todos verificados WCAG AA) */
+  --status-success-bg: #E7F5EC;
+  --status-success-ink: #146334;
+  --status-warning-bg: #FFF4E2;
+  --status-warning-ink: #7F4700;
+  --status-info-bg: #EBF2FA;
+  --status-info-ink: #1B4F8C;
+  --status-danger-bg: #FDECEB;
+  --status-danger-ink: #A81B11;
+
+  /* Tipografía: Prioriza Syntax, luego geométricas/humanistas limpias */
+  --font-sans: 'Syntax', 'Syntax LT Std', 'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Escala tipográfica accesible */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.375rem;   /* 22px */
+  --text-2xl: 1.625rem;  /* 26px */
+
+  /* Geometría Modular */
+  --radius-sm: 8px;
+  --radius-md: 12px;     /* Obligatorio para tarjetas */
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Sombras sutiles */
+  --shadow-card: 0 2px 10px rgba(24, 28, 32, 0.055);
+  --shadow-elevated: 0 8px 24px rgba(24, 28, 32, 0.12);
+  --shadow-nav: 0 -2px 12px rgba(24, 28, 32, 0.06);
+
+  /* Áreas táctiles mínimas WCAG / Mobile HIG */
+  --touch-min: 44px;
+
+  /* Transiciones suaves */
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+}

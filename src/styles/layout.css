@@ -1,0 +1,344 @@
+/* ==========================================================================
+   UDI Creativa — App Shell, Header, Bottom Navigation & Responsive Grid
+   ========================================================================== */
+
+.app-shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: var(--udi-bg);
+  position: relative;
+}
+
+@media (min-width: 980px) {
+  body {
+    background-color: #E8EDF2;
+    padding: 16px;
+  }
+
+  .app-shell {
+    min-height: calc(100dvh - 32px);
+    border-radius: 20px;
+    border: 1px solid var(--udi-border);
+    box-shadow: var(--shadow-elevated);
+    overflow: clip;
+  }
+}
+
+/* Header Institucional Sticky */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: var(--udi-white);
+  border-bottom: 1px solid var(--udi-border);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--touch-min);
+  text-align: left;
+  border-radius: var(--radius-sm);
+  padding: 2px 4px;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: var(--udi-white);
+  border: 1px solid var(--udi-border);
+  padding: 2px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  color: var(--udi-charcoal);
+  line-height: 1.15;
+}
+
+.brand-sub {
+  font-size: 0.75rem;
+  color: var(--udi-slate-text);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--udi-border);
+  background-color: var(--udi-bg);
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+@media (min-width: 520px) {
+  .avatar-btn {
+    padding-right: 10px;
+  }
+}
+
+.avatar-btn:hover {
+  border-color: var(--udi-slate);
+  background-color: var(--udi-bg-elevated);
+}
+
+.avatar-btn.active {
+  border-color: var(--udi-red);
+  background-color: var(--udi-red-soft);
+}
+
+.avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--udi-charcoal);
+  color: var(--udi-white);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.avatar-circle.docente {
+  background-color: var(--udi-red);
+}
+
+.avatar-role-label {
+  display: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--udi-charcoal);
+}
+
+@media (min-width: 520px) {
+  .avatar-role-label {
+    display: inline;
+  }
+}
+
+/* Barra contextual de rol actual */
+.role-strip {
+  background-color: var(--udi-white);
+  border-bottom: 1px solid var(--udi-border);
+  padding: 6px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: var(--text-xs);
+}
+
+.role-strip-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--udi-slate-text);
+  font-weight: 600;
+}
+
+.role-strip strong {
+  color: var(--udi-charcoal);
+}
+
+/* Main Content Viewport */
+.app-main {
+  flex: 1;
+  min-height: 60vh;
+  padding: 16px 16px calc(96px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.app-shell.logged-out .header-actions,
+.app-shell.logged-out .role-strip,
+.app-shell.logged-out .bottom-nav {
+  display: none !important;
+}
+
+.app-shell.logged-out .app-main {
+  padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 640px) {
+  .app-main {
+    padding: 20px 24px calc(104px + env(safe-area-inset-bottom, 0px));
+    gap: 22px;
+  }
+}
+
+/* Modular Grids */
+.app-main > * {
+  min-width: 0;
+}
+
+.grid-1 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (min-width: 620px) {
+  .grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.grid-compact-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (min-width: 620px) {
+  .grid-compact-2 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.h-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scroll-snap-type: x mandatory;
+}
+
+.h-scroll > * {
+  scroll-snap-align: start;
+}
+
+/* Bottom Navigation Bar (5 accesos principales + toque mínimo 44px) */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 960px;
+  z-index: 45;
+  background-color: var(--udi-white);
+  border-top: 1px solid var(--udi-border);
+  box-shadow: var(--shadow-nav);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 980px) {
+  .bottom-nav {
+    position: sticky;
+    left: auto;
+    transform: none;
+    border-radius: 0 0 20px 20px;
+  }
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 56px;
+  min-width: var(--touch-min);
+  padding: 5px 2px;
+  border-radius: var(--radius-sm);
+  color: var(--udi-charcoal-soft);
+  font-size: 0.6875rem;
+  line-height: 1.15;
+  text-align: center;
+  font-weight: 700;
+  position: relative;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.nav-item svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+
+.nav-item:hover {
+  background-color: var(--udi-bg);
+  color: var(--udi-charcoal);
+}
+
+.nav-item.active {
+  color: var(--udi-red-ink);
+  font-weight: 800;
+}
+
+.nav-item.active::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 22%;
+  right: 22%;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background-color: var(--udi-red);
+}
+
+.nav-badge {
+  position: absolute;
+  top: 4px;
+  right: 16%;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: var(--radius-pill);
+  background-color: var(--udi-red);
+  color: var(--udi-white);
+  font-size: 0.625rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
