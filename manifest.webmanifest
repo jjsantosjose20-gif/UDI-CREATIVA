@@ -1,0 +1,20 @@
+{
+  "id": "./index.html",
+  "name": "UDI Creativa — Diseño Gráfico",
+  "short_name": "UDI Creativa",
+  "description": "Plataforma móvil de la Carrera de Diseño Gráfico de la Universidad para el Desarrollo y la Innovación (UDI, Santa Cruz - Bolivia).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F7F9",
+  "theme_color": "#D8281B",
+  "lang": "es-BO",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "1080x1080",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
