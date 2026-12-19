@@ -1,0 +1,25 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UDI Creativa — Carrera de Diseño Gráfico UDI Santa Cruz Bolivia">
+  <rect width="1200" height="630" fill="#181C20"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#FFFFFF"/>
+  <rect x="64" y="64" width="360" height="502" rx="28" fill="#D8281B"/>
+  <rect x="200" y="64" width="224" height="502" fill="#D8281B"/>
+  <rect x="128" y="138" width="144" height="144" rx="28" fill="#FFFFFF"/>
+  <text x="200" y="232" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="68" fill="#D8281B">UC</text>
+  <text x="128" y="346" font-family="sans-serif" font-weight="800" font-size="34" fill="#FFFFFF">UDI CREATIVA</text>
+  <text x="128" y="388" font-family="sans-serif" font-weight="600" font-size="20" fill="#FFFFFF">Diseño Gráfico • UDI</text>
+  <text x="128" y="422" font-family="sans-serif" font-weight="600" font-size="20" fill="#FFFFFF">Santa Cruz, Bolivia</text>
+
+  <text x="484" y="186" font-family="sans-serif" font-weight="800" font-size="52" fill="#181C20">Lienzo Modular Dinámico</text>
+  <text x="484" y="242" font-family="sans-serif" font-weight="600" font-size="26" fill="#181C20">Portafolios, Convocatorias, Eventos y Recursos PDF</text>
+
+  <rect x="484" y="294" width="270" height="90" rx="14" fill="#F5F7F9" stroke="#758695" stroke-width="2"/>
+  <text x="512" y="336" font-family="sans-serif" font-weight="800" font-size="22" fill="#181C20">Identidad &amp; UI/UX</text>
+  <text x="512" y="366" font-family="sans-serif" font-weight="600" font-size="16" fill="#181C20">Editorial • Packaging</text>
+
+  <rect x="780" y="294" width="290" height="90" rx="14" fill="#F5F7F9" stroke="#758695" stroke-width="2"/>
+  <text x="808" y="336" font-family="sans-serif" font-weight="800" font-size="22" fill="#181C20">Ética y Antiplagio</text>
+  <text x="808" y="366" font-family="sans-serif" font-weight="600" font-size="16" fill="#181C20">Revisión Docente UDI</text>
+
+  <rect x="484" y="424" width="290" height="68" rx="34" fill="#D8281B"/>
+  <text x="629" y="466" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">Explorar Comunidad →</text>
+</svg>
